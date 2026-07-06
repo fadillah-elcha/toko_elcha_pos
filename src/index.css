@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Redefine emerald as gorgeous Lilac purple shades */
+  --color-emerald-50: #faf5ff;     /* Warm white-lilac */
+  --color-emerald-100: #f3e8ff;    /* Very soft lilac */
+  --color-emerald-200: #e9d5ff;    /* Light lilac-purple */
+  --color-emerald-300: #d8b4fe;    /* Lilac accent border/badge */
+  --color-emerald-400: #c084fc;    /* Lilac interactive */
+  --color-emerald-500: #a855f7;    /* Primary Lilac */
+  --color-emerald-600: #9333ea;    /* Active/hover Lilac */
+  --color-emerald-700: #7e22ce;    /* Deep lilac */
+  --color-emerald-800: #6b21a8;    /* Dark lilac */
+  --color-emerald-900: #581c87;
+
+  /* Redefine teal as gorgeous Pink shades */
+  --color-teal-50: #fdf2f8;        /* Soft pink tint */
+  --color-teal-100: #fce7f3;       /* Pink 100 */
+  --color-teal-200: #fbcfe8;       /* Pink 200 */
+  --color-teal-300: #f9a8d4;       /* Pink 300 */
+  --color-teal-400: #f472b6;       /* Medium pink */
+  --color-teal-500: #ec4899;       /* Accent pink */
+  --color-teal-600: #db2777;       /* Deep pink */
+  --color-teal-700: #be185d;
+  --color-teal-800: #9d174d;
+  --color-teal-900: #831843;
+
+  /* Redefine indigo as lilac purple shades */
+  --color-indigo-50: #faf5ff;
+  --color-indigo-100: #f3e8ff;
+  --color-indigo-200: #e9d5ff;
+  --color-indigo-500: #a855f7;
+  --color-indigo-600: #9333ea;
+  --color-indigo-700: #7e22ce;
+
+  /* Redefine blue as warm pink-purple transition tones */
+  --color-blue-50: #fdf2f8;
+  --color-blue-100: #fce7f3;
+  --color-blue-500: #f472b6;
+  --color-blue-600: #ec4899;
+  --color-blue-700: #db2777;
+
+  /* Refine slate to have a subtle, premium lilac-lavender undertone */
+  --color-slate-50: #fafafc;
+  --color-slate-100: #f6f6fb;
+  --color-slate-200: #ebebf5;
+  --color-slate-300: #d6d6e8;
+  --color-slate-400: #a3a3c5;
+  --color-slate-500: #7d7da5;
+  --color-slate-600: #5e5e87;
+  --color-slate-700: #46466b;
+  --color-slate-800: #2f2f4e;
+  --color-slate-900: #1b1b32;
+}

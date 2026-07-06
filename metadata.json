@@ -1,0 +1,6 @@
+{
+  "name": "Sistem Kasir POS",
+  "description": "Sistem Informasi Kasir (Point of Sale) modern, bersih, dan responsif dengan manajemen produk, transaksi kasir, dan laporan penjualan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
